@@ -1,0 +1,2 @@
+import Link from 'next/link';
+export default function NotFound(){return <div className="page-content"><section className="empty-state" style={{marginTop:30}}><span className="eyebrow" style={{justifyContent:'center',marginBottom:20}}>A LITTLE OFF THE BEATEN PATH</span><h2>This page is yet to be written.</h2><p>Find your way back to the QWEEN brand world.</p><Link href="/" className="button dark">Back to the introduction</Link></section></div>;}

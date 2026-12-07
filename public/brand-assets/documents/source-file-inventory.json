@@ -1,0 +1,409 @@
+{
+  "source": "User-supplied local brand folder",
+  "files": [
+    {
+      "id": "brand-color-brand-primary-color-palatte-pdf",
+      "name": "Brand Primary Color Palatte.pdf",
+      "relativePath": "Brand Color/Brand Primary Color Palatte.pdf",
+      "bytes": 6446291,
+      "format": "PDF",
+      "status": "supplied-reference",
+      "approved": false,
+      "pages": 33,
+      "textCharacters": 7900
+    },
+    {
+      "id": "brand-color-teal-pdf",
+      "name": "TEAL.pdf",
+      "relativePath": "Brand Color/TEAL.pdf",
+      "bytes": 1473405,
+      "format": "PDF",
+      "status": "supplied-reference",
+      "approved": false,
+      "pages": 13,
+      "textCharacters": 1459
+    },
+    {
+      "id": "brand-guidelines-by-open-design-qween-brand-guideline-18th-may-pdf",
+      "name": "Qween Brand Guideline 18th May.pdf",
+      "relativePath": "Brand Guidelines - By OPEN Design/Qween Brand Guideline 18th May.pdf",
+      "bytes": 461462930,
+      "format": "PDF",
+      "status": "supplied-reference",
+      "approved": false,
+      "pages": 201,
+      "textCharacters": 69927
+    },
+    {
+      "id": "brand-patterns-brand-pattern-exploration-pdf",
+      "name": "Brand Pattern Exploration.pdf",
+      "relativePath": "Brand Patterns/Brand Pattern Exploration.pdf",
+      "bytes": 33406074,
+      "format": "PDF",
+      "status": "supplied-reference",
+      "approved": false,
+      "pages": 52,
+      "textCharacters": 5378
+    },
+    {
+      "id": "brand-patterns-brand-patterns-qween-pdf",
+      "name": "Brand Patterns - Qween.pdf",
+      "relativePath": "Brand Patterns/Brand Patterns - Qween.pdf",
+      "bytes": 14073516,
+      "format": "PDF",
+      "status": "supplied-reference",
+      "approved": false,
+      "pages": 16,
+      "textCharacters": 3304
+    },
+    {
+      "id": "brand-patterns-by-open-agency-2025-162-qween-scallop-pattern-01-svg",
+      "name": "2025_162 Qween Scallop Pattern-01.svg",
+      "relativePath": "Brand Patterns/By OPEN Agency/2025_162 Qween Scallop Pattern-01.svg",
+      "bytes": 551138,
+      "format": "SVG",
+      "status": "supplied-reference",
+      "approved": false
+    },
+    {
+      "id": "brand-patterns-by-open-agency-2025-162-qween-scallop-pattern-02-svg",
+      "name": "2025_162 Qween Scallop Pattern-02.svg",
+      "relativePath": "Brand Patterns/By OPEN Agency/2025_162 Qween Scallop Pattern-02.svg",
+      "bytes": 605382,
+      "format": "SVG",
+      "status": "supplied-reference",
+      "approved": false
+    },
+    {
+      "id": "brand-patterns-by-open-agency-qween-scallop-pattern-ai",
+      "name": "Qween Scallop Pattern.ai",
+      "relativePath": "Brand Patterns/By OPEN Agency/Qween Scallop Pattern.ai",
+      "bytes": 899888,
+      "format": "AI",
+      "status": "supplied-reference",
+      "approved": false
+    },
+    {
+      "id": "brand-patterns-vector-file-brand-patterns-qween-ai",
+      "name": "Brand Patterns - Qween.ai",
+      "relativePath": "Brand Patterns/Vector File/Brand Patterns - Qween.ai",
+      "bytes": 14707217,
+      "format": "AI",
+      "status": "supplied-reference",
+      "approved": false
+    },
+    {
+      "id": "brand-patterns-vector-file-shortlisted-patterns-ai",
+      "name": "Shortlisted Patterns.ai",
+      "relativePath": "Brand Patterns/Vector File/Shortlisted Patterns.ai",
+      "bytes": 31158718,
+      "format": "AI",
+      "status": "supplied-reference",
+      "approved": false
+    },
+    {
+      "id": "brand-patterns-vector-file-ppt-ai",
+      "name": "ppt .ai",
+      "relativePath": "Brand Patterns/Vector File/ppt .ai",
+      "bytes": 21636481,
+      "format": "AI",
+      "status": "supplied-reference",
+      "approved": false
+    },
+    {
+      "id": "brand-visual-direction-brand-visual-direction-deck-copy-pdf",
+      "name": "Brand Visual Direction Deck copy.pdf",
+      "relativePath": "Brand Visual direction/Brand Visual Direction Deck copy.pdf",
+      "bytes": 42753172,
+      "format": "PDF",
+      "status": "supplied-reference",
+      "approved": false,
+      "pages": 55,
+      "textCharacters": 7631
+    },
+    {
+      "id": "brand-board-brand-board-jpg",
+      "name": "brand board.jpg",
+      "relativePath": "Brand board/brand board.jpg",
+      "bytes": 2073828,
+      "format": "JPG",
+      "status": "supplied-reference",
+      "approved": false
+    },
+    {
+      "id": "brand-shoot-brief-brand-brief-pdf",
+      "name": "Brand Brief.pdf",
+      "relativePath": "Brand shoot brief/Brand Brief.pdf",
+      "bytes": 17102786,
+      "format": "PDF",
+      "status": "supplied-reference",
+      "approved": false,
+      "pages": 24,
+      "textCharacters": 1566
+    },
+    {
+      "id": "brown-diamonds-diamond-pdf",
+      "name": "diamond.pdf",
+      "relativePath": "Brown Diamonds/diamond.pdf",
+      "bytes": 1514856,
+      "format": "PDF",
+      "status": "supplied-reference",
+      "approved": false,
+      "pages": 1,
+      "textCharacters": 141
+    },
+    {
+      "id": "campaign-ideas-ideas-for-magazine-cover-collection-launches-campaigns-pdf",
+      "name": "Ideas for Magazine cover_ collection launches_Campaigns.pdf",
+      "relativePath": "Campaign Ideas/Ideas for Magazine cover_ collection launches_Campaigns.pdf",
+      "bytes": 12745337,
+      "format": "PDF",
+      "status": "supplied-reference",
+      "approved": false,
+      "pages": 41,
+      "textCharacters": 23138
+    },
+    {
+      "id": "coming-soon-ui-design-coming-soon-desktop-pdf",
+      "name": "Coming soon desktop.pdf",
+      "relativePath": "Coming Soon UI Design /Coming soon desktop.pdf",
+      "bytes": 1167768,
+      "format": "PDF",
+      "status": "supplied-reference",
+      "approved": false,
+      "pages": 1,
+      "textCharacters": 408
+    },
+    {
+      "id": "coming-soon-ui-design-coming-soon-mweb-pdf",
+      "name": "Coming soon mweb.pdf",
+      "relativePath": "Coming Soon UI Design /Coming soon mweb.pdf",
+      "bytes": 927717,
+      "format": "PDF",
+      "status": "supplied-reference",
+      "approved": false,
+      "pages": 1,
+      "textCharacters": 306
+    },
+    {
+      "id": "figurine-deck-figurine-ideas-pdf",
+      "name": "Figurine Ideas.pdf",
+      "relativePath": "Figurine Deck/Figurine Ideas.pdf",
+      "bytes": 14488197,
+      "format": "PDF",
+      "status": "supplied-reference",
+      "approved": false,
+      "pages": 16,
+      "textCharacters": 8295
+    },
+    {
+      "id": "passport-passport-30th-jan-pdf",
+      "name": "Passport 30th Jan .pdf",
+      "relativePath": "Passport/Passport 30th Jan .pdf",
+      "bytes": 13174556,
+      "format": "PDF",
+      "status": "supplied-reference",
+      "approved": false,
+      "pages": 55,
+      "textCharacters": 926
+    },
+    {
+      "id": "persona-deck-persona-in-house-deck-pdf",
+      "name": "Persona In-house Deck.pdf",
+      "relativePath": "Persona Deck /Persona In-house Deck.pdf",
+      "bytes": 12679296,
+      "format": "PDF",
+      "status": "supplied-reference",
+      "approved": false,
+      "pages": 12,
+      "textCharacters": 4561
+    },
+    {
+      "id": "persona-props-deck-persona-shoot-props-pdf",
+      "name": "Persona Shoot Props.pdf",
+      "relativePath": "Persona Props Deck/Persona Shoot Props.pdf",
+      "bytes": 172798577,
+      "format": "PDF",
+      "status": "supplied-reference",
+      "approved": false,
+      "pages": 28,
+      "textCharacters": 2042
+    },
+    {
+      "id": "persona-shoot-deck-persona-shoot-deck-pdf",
+      "name": "Persona shoot deck.pdf",
+      "relativePath": "Persona Shoot Deck/Persona shoot deck.pdf",
+      "bytes": 36170228,
+      "format": "PDF",
+      "status": "supplied-reference",
+      "approved": false,
+      "pages": 31,
+      "textCharacters": 1175
+    },
+    {
+      "id": "photo-booth-the-aesthetic-corner-pdf",
+      "name": "The aesthetic corner.pdf",
+      "relativePath": "Photo Booth/The aesthetic corner.pdf",
+      "bytes": 12432975,
+      "format": "PDF",
+      "status": "supplied-reference",
+      "approved": false,
+      "pages": 20,
+      "textCharacters": 4649
+    },
+    {
+      "id": "qween-stationary-cards-v3-print-pdf",
+      "name": "Cards v3 print.pdf",
+      "relativePath": "Qween Stationary/Cards v3 print.pdf",
+      "bytes": 3521784,
+      "format": "PDF",
+      "status": "supplied-reference",
+      "approved": false,
+      "pages": 53,
+      "textCharacters": 1647
+    },
+    {
+      "id": "qween-stationary-envelopes-pdf",
+      "name": "Envelopes.pdf",
+      "relativePath": "Qween Stationary/Envelopes.pdf",
+      "bytes": 11612777,
+      "format": "PDF",
+      "status": "supplied-reference",
+      "approved": false,
+      "pages": 2,
+      "textCharacters": 32
+    },
+    {
+      "id": "qween-stationary-id-cards-final-design-pdf",
+      "name": "ID Cards final design.pdf",
+      "relativePath": "Qween Stationary/ID Cards final design.pdf",
+      "bytes": 5035663,
+      "format": "PDF",
+      "status": "supplied-reference",
+      "approved": false,
+      "pages": 2,
+      "textCharacters": 590
+    },
+    {
+      "id": "qween-stationary-invoices-pdf",
+      "name": "Invoices.pdf",
+      "relativePath": "Qween Stationary/Invoices.pdf",
+      "bytes": 135901,
+      "format": "PDF",
+      "status": "supplied-reference",
+      "approved": false,
+      "pages": 2,
+      "textCharacters": 2553
+    },
+    {
+      "id": "qween-stationary-letterhead-final-design-pdf",
+      "name": "Letterhead final design.pdf",
+      "relativePath": "Qween Stationary/Letterhead final design.pdf",
+      "bytes": 91179,
+      "format": "PDF",
+      "status": "supplied-reference",
+      "approved": false,
+      "pages": 1,
+      "textCharacters": 203
+    },
+    {
+      "id": "qween-stationary-postcard-pdf",
+      "name": "Postcard.pdf",
+      "relativePath": "Qween Stationary/Postcard.pdf",
+      "bytes": 23030338,
+      "format": "PDF",
+      "status": "supplied-reference",
+      "approved": false,
+      "pages": 4,
+      "textCharacters": 162
+    },
+    {
+      "id": "qween-stationary-t-shirt-design-final-design-pdf",
+      "name": "T-Shirt Design final design.pdf",
+      "relativePath": "Qween Stationary/T-Shirt Design final design.pdf",
+      "bytes": 71664,
+      "format": "PDF",
+      "status": "supplied-reference",
+      "approved": false,
+      "pages": 2,
+      "textCharacters": 32
+    },
+    {
+      "id": "qween-stationary-brand-stamps-selected-pdf",
+      "name": "brand stamps_ selected.pdf",
+      "relativePath": "Qween Stationary/brand stamps_ selected.pdf",
+      "bytes": 472080,
+      "format": "PDF",
+      "status": "supplied-reference",
+      "approved": false,
+      "pages": 1,
+      "textCharacters": 16
+    },
+    {
+      "id": "rtb-icons-rtb-icons-pdf",
+      "name": "RTB Icons.pdf",
+      "relativePath": "RTB Icons/RTB Icons.pdf",
+      "bytes": 12962906,
+      "format": "PDF",
+      "status": "supplied-reference",
+      "approved": false,
+      "pages": 19,
+      "textCharacters": 1240
+    },
+    {
+      "id": "render-guideline-qween-brand-guideline-pdf",
+      "name": "Qween Brand Guideline.pdf",
+      "relativePath": "Render Guideline/Qween Brand Guideline.pdf",
+      "bytes": 569433112,
+      "format": "PDF",
+      "status": "supplied-reference",
+      "approved": false,
+      "pages": 197,
+      "textCharacters": 69855
+    },
+    {
+      "id": "retail-staff-uniform-barista-steward-uniform-deck-pdf",
+      "name": "Barista_Steward Uniform Deck.pdf",
+      "relativePath": "Retail Staff Uniform/Barista_Steward Uniform Deck.pdf",
+      "bytes": 28065441,
+      "format": "PDF",
+      "status": "supplied-reference",
+      "approved": false,
+      "pages": 18,
+      "textCharacters": 2014
+    },
+    {
+      "id": "retail-staff-uniform-uniform-deck-pdf",
+      "name": "Uniform Deck.pdf",
+      "relativePath": "Retail Staff Uniform/Uniform Deck.pdf",
+      "bytes": 28065417,
+      "format": "PDF",
+      "status": "supplied-reference",
+      "approved": false,
+      "pages": 18,
+      "textCharacters": 2014
+    },
+    {
+      "id": "retail-staff-uniform-design-brief-for-rso-pdf",
+      "name": "design brief for rso.pdf",
+      "relativePath": "Retail Staff Uniform/design brief for rso.pdf",
+      "bytes": 5545357,
+      "format": "PDF",
+      "status": "supplied-reference",
+      "approved": false,
+      "pages": 15,
+      "textCharacters": 4484
+    },
+    {
+      "id": "catalog-best-practices-catalog-best-practices-pdf",
+      "name": "catalog Best Practices.pdf",
+      "relativePath": "catalog best practices/catalog Best Practices.pdf",
+      "bytes": 83001440,
+      "format": "PDF",
+      "status": "supplied-reference",
+      "approved": false,
+      "pages": 77,
+      "textCharacters": 11941
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+
+--- PAGE 1 ---
+Teal
+Exploring
+
+--- PAGE 2 ---
+TEAL RGB VALUE
+RGB values are displayed in the following format: 
+RGB(RR,GG,BB). From the color codes below you 
+can see that teal contains no red.
+The teal RGB value is RGB(0,128,128).
+TEAL HEX CODE
+Just like the RGB value, hex codes also specify how 
+much red, green, and blue are within a specific color 
+and are displayed in the following format #RRGGBB.
+The teal hex color code is #008080.
+Teal is a tertiary color 
+and is obtained by mixing 
+50% Blue & 
+50% Green
+
+--- PAGE 3 ---
+Tones, Shades & Tint 
+Understanding 
+
+--- PAGE 4 ---
+Shades Of Teal
+To create different shades of teal, simply add black to the base color. These are just some of the shades that can be created:
+Teal Tints 
+By adding black, white, and gray to the base teal color, you can create an incredibly wide range of different colors!
+
+--- PAGE 5 ---
+Teal Tones
+And for more subdued teal colors, add gray to the base color creating different teal tones.
+
+--- PAGE 6 ---
+Popular Teal Colors
+There are quite a few different 
+shades of teal that you can choose 
+from. Here are a couple of the more 
+popular teal colors along with their 
+corresponding hex color codes and 
+RGB values:
+
+--- PAGE 7 ---
+Complementary 
+
+--- PAGE 8 ---
+Recommended
+036260
+
+--- PAGE 9 ---
+Suggestions
+
+--- PAGE 10 ---
+
+--- PAGE 11 ---
+
+--- PAGE 12 ---
+ Brand Color Palatte- 1
+MAIN BOLD
+SECOND MAIN
+ACCENT
+CHAMPAGNE
+NEUTRAL-1
+NEUTRAL-2
+
+--- PAGE 13 ---
+THANK YOU

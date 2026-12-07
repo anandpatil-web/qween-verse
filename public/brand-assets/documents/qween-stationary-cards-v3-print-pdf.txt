@@ -1,0 +1,262 @@
+
+--- PAGE 1 ---
+ELEGANCE
+K
+K
+
+--- PAGE 2 ---
+SOPHISTICATION
+K
+K
+
+--- PAGE 3 ---
+LOVE
+K
+K
+
+--- PAGE 4 ---
+GRACE
+K
+K
+
+--- PAGE 5 ---
+HERITAGE
+J
+J
+
+--- PAGE 6 ---
+AUTHENTICITY
+J
+J
+
+--- PAGE 7 ---
+EXCLUSIVITY
+J
+J
+
+--- PAGE 8 ---
+LEGACY
+J
+J
+
+--- PAGE 9 ---
+ARTISTRY
+Q
+Q
+
+--- PAGE 10 ---
+PRECISION
+Q
+Q
+
+--- PAGE 11 ---
+EXCELLENCE
+Q
+Q
+
+--- PAGE 12 ---
+PURITY
+Q
+Q
+
+--- PAGE 13 ---
+ELEGANCE
+A
+A
+
+--- PAGE 14 ---
+PERFECTION
+A
+A
+
+--- PAGE 15 ---
+TIMELESSNESS
+A
+A
+
+--- PAGE 16 ---
+INTEGRITY
+A
+A
+
+--- PAGE 17 ---
+RESPECT
+2
+2
+
+--- PAGE 18 ---
+DIGNITY
+2
+2
+
+--- PAGE 19 ---
+EMPOWERMENT
+2
+2
+
+--- PAGE 20 ---
+COMMUNITY
+2
+2
+
+--- PAGE 21 ---
+BELONGING
+3
+3
+
+--- PAGE 22 ---
+CELEBRATION
+3
+3
+
+--- PAGE 23 ---
+PRIDE
+3
+3
+
+--- PAGE 24 ---
+HARMONY
+3
+3
+
+--- PAGE 25 ---
+IMAGINATION
+4
+4
+
+--- PAGE 26 ---
+CREATIVITY
+4
+4
+
+--- PAGE 27 ---
+BOLDNESS
+4
+4
+
+--- PAGE 28 ---
+PROGRESS
+4
+4
+
+--- PAGE 29 ---
+VISION
+5
+5
+
+--- PAGE 30 ---
+TRANSFORMATION
+5
+5
+
+--- PAGE 31 ---
+MODERNITY
+5
+5
+
+--- PAGE 32 ---
+LEADERSHIP
+5
+5
+
+--- PAGE 33 ---
+ASPIRATION
+6
+6
+
+--- PAGE 34 ---
+INCLUSIVITY
+6
+6
+
+--- PAGE 35 ---
+INNOVATION
+6
+6
+
+--- PAGE 36 ---
+RELATABLE
+6
+6
+
+--- PAGE 37 ---
+INSPIRATION
+7
+7
+
+--- PAGE 38 ---
+CRAFTSMANSHIP
+7
+7
+
+--- PAGE 39 ---
+SERENITY
+7
+7
+
+--- PAGE 40 ---
+TRUST
+7
+7
+
+--- PAGE 41 ---
+MINIMALISM
+8
+8
+
+--- PAGE 42 ---
+GRANDEUR
+8
+8
+
+--- PAGE 43 ---
+BALANCE
+8
+8
+
+--- PAGE 44 ---
+HOSPITALITY
+8
+8
+
+--- PAGE 45 ---
+RADIANCE
+9
+9
+
+--- PAGE 46 ---
+RESPONSIBILITY
+9
+9
+
+--- PAGE 47 ---
+CONTRIBUTION
+9
+9
+
+--- PAGE 48 ---
+GLAMOUR
+9
+9
+
+--- PAGE 49 ---
+SUSTAINABILITY
+10
+10
+
+--- PAGE 50 ---
+TRANSPARENCY
+10
+10
+
+--- PAGE 51 ---
+CONSCIOUSNESS
+10
+10
+
+--- PAGE 52 ---
+PRESERVATION
+10
+10
+
+--- PAGE 53 ---

@@ -1,0 +1,47 @@
+
+--- PAGE 1 ---
+Graphic Designer
+Nandika Gautam
+EMPLOYEE ID:
+35468C
+
+--- PAGE 2 ---
+Company Stamp
+Company Stamp
+DATE OF JOINING
+DATE OF JOINING
+26th Dec, 2025
+26th Dec, 2025
+BLOOD GROUP
+BLOOD GROUP
+O+
+O+
+VALID UNTIL
+VALID UNTIL
+26th Dec, 2026
+26th Dec, 2026
+OFFICE ADDRESS
+OFFICE ADDRESS
++91 12345 67891
+loremipsum@gmail.com
+www.loremipsum.com
+dolor sit amet, 
+consectetuer adipiscing 
+elit, sed diam nonummy 
+nibh
++91 12345 67891
+loremipsum@gmail.com
+www.loremipsum.com
+dolor sit amet, 
+consectetuer adipiscing 
+elit, sed diam nonummy 
+nibh
+DOB
+DOB
+26th Dec, 2026
+26th Dec, 2026
+:
+:
+:
+:
+:
